@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SELF = fileURLToPath(import.meta.url);
-const HOST = 'iphones14pro-demo.netlify.app';
+const HOST = 'istoreplus-demo.netlify.app';
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'fonts', '.netlify']);
 const TEXT_EXT = new Set(['.html', '.css', '.js', '.mjs', '.json', '.toml', '.md', '.svg', '.txt', '.xml', '.webmanifest', '']);
 
@@ -25,8 +25,7 @@ const textFiles = files.filter(f => TEXT_EXT.has(path.extname(f)) && f !== SELF 
 //    technical standard (iOS home-screen icon), not a brand mention — the only allowed match.
 const oldNames = [['ap', 'ple'], ['iphones', '14pro'], ['iphone', '14pro']].map(p => p.join(''));
 for (const f of textFiles) {
-  // The current production host keeps its old name until the Netlify site is renamed.
-  const text = fs.readFileSync(f, 'utf8').replaceAll('rel="apple-touch-icon"', '').replaceAll(HOST, '');
+  const text = fs.readFileSync(f, 'utf8').replaceAll('rel="apple-touch-icon"', '');
   for (const name of oldNames) {
     const re = new RegExp(name, 'i');
     const lines = text.split('\n').map((l, i) => re.test(l) ? i + 1 : 0).filter(Boolean);

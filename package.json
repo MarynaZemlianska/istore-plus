@@ -23,7 +23,7 @@
   "bugs": {
     "url": "https://github.com/MarynaZemlianska/istore-plus/issues"
   },
-  "homepage": "https://iphones14pro-demo.netlify.app",
+  "homepage": "https://istoreplus-demo.netlify.app",
   "devDependencies": {
     "csso": "^5.0.5",
     "csso-cli": "^4.0.2",

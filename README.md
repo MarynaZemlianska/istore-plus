@@ -4,7 +4,7 @@ A portfolio project by **Web{LAB} Zemlianska**: a responsive, multilingual landi
 
 > **Demo only.** IStore+ is a fictional brand. The site sells nothing, accepts no orders or payments and collects no personal data. It is not an official store, representative or authorised reseller of any manufacturer. Model names and trademarks belong to their respective owners and are used for illustration only.
 
-**Live demo:** https://iphones14pro-demo.netlify.app
+**Live demo:** https://istoreplus-demo.netlify.app
 
 ## Features
 
