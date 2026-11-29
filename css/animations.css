@@ -252,18 +252,34 @@ body::after {
     margin: 0 6px;
 }
 
-.logo-img {
-    filter: invert(1);
+/* ---------- Текстовый логотип IStore+ ---------- */
+.brand-logo {
+    display: inline-flex;
+    align-items: baseline;
+    font-family: var(--display);
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: -.04em;
+    white-space: nowrap;
+    color: var(--fg);
 }
 
-.nav-logo img,
-.footer-logo img {
+.brand-logo__plus {
+    display: inline-block;
+    margin-left: .08em;
+    color: var(--acid);
     transition: transform 1s var(--expo);
 }
 
-.nav-logo img:hover,
-.footer-logo img:hover {
-    transform: rotate(-180deg) scale(.85);
+.brand-logo:hover .brand-logo__plus,
+.brand-logo:focus-visible .brand-logo__plus {
+    transform: rotate(-180deg) scale(1.2);
+}
+
+.brand-logo:focus-visible {
+    outline: 1px solid var(--acid);
+    outline-offset: 6px;
 }
 
 /* ---------- HERO ---------- */
@@ -978,7 +994,7 @@ body::after {
 .fx-bigword {
     font-family: var(--display);
     font-weight: 900;
-    font-size: 11.6vw;
+    font-size: 17vw;
     line-height: .8;
     letter-spacing: -.05em;
     white-space: nowrap;
@@ -992,6 +1008,10 @@ body::after {
 .fx-bigword span {
     display: inline-block;
     transition: color .3s, -webkit-text-stroke-color .3s, transform .6s var(--expo);
+}
+
+.fx-bigword .fx-bigword__plus {
+    -webkit-text-stroke-color: rgba(200, 255, 0, .55);
 }
 
 .fx-bigword span:hover {
@@ -1264,7 +1284,7 @@ body::after {
     margin: 0;
     padding: 0 0 30px;
     font-family: var(--mono);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.6;
     letter-spacing: .04em;
     color: var(--muted);
@@ -1307,7 +1327,7 @@ body::after {
     font-size: 12px;
     line-height: 1.5;
     letter-spacing: .02em;
-    color: var(--muted);
+    color: #8f8f8f; /* светлее --muted: контраст ≥ 4.5:1 на --bg-2 */
 }
 
 .demo-notice__text strong {
@@ -1327,7 +1347,7 @@ body::after {
     }
 
     .demo-notice__text {
-        font-size: 11px;
+        font-size: 12px;
     }
 }
 

@@ -1,21 +1,29 @@
 {
-  "name": "iphone14pro",
+  "name": "istore-plus",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "description": "IStore+ — demo electronics and tech store (portfolio project by Web{LAB} Zemlianska). No real sales, no data collection.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node tests/check.mjs"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zemaruv/iphone14pro.git"
+    "url": "git+https://github.com/MarynaZemlianska/istore-plus.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "portfolio",
+    "demo",
+    "landing",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Web{LAB} Zemlianska",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/zemaruv/iphone14pro/issues"
+    "url": "https://github.com/MarynaZemlianska/istore-plus/issues"
   },
-  "homepage": "https://github.com/zemaruv/iphone14pro#readme",
+  "homepage": "https://iphones14pro-demo.netlify.app",
   "devDependencies": {
     "csso": "^5.0.5",
     "csso-cli": "^4.0.2",
@@ -30,6 +38,5 @@
     "source-map": "^0.6.1",
     "source-map-js": "^1.2.1",
     "source-map-support": "^0.5.21"
-  },
-  "description": ""
+  }
 }

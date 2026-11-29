@@ -57,7 +57,7 @@
 
     /* ---------- Прелоадер: счётчик 0 → 100 ---------- */
     const preloader = el('div', 'fx-preloader',
-        '<div class="fx-preloader__top"><span>iPhone 14 Pro</span><span>Loading</span><span>©2026</span></div>' +
+        '<div class="fx-preloader__top"><span>IStore+</span><span>Loading</span><span>Demo ©2026</span></div>' +
         '<div class="fx-preloader__count">000</div>');
     document.body.prepend(preloader);
     const countEl = $('.fx-preloader__count', preloader);
@@ -162,7 +162,7 @@
     if (footer) {
         const big = el('div', 'fx-bigword');
         big.setAttribute('aria-hidden', 'true');
-        big.innerHTML = [...'IPHONE14PRO'].map(c => `<span>${c}</span>`).join('');
+        big.innerHTML = [...'ISTORE+'].map(c => `<span${c === '+' ? ' class="fx-bigword__plus"' : ''}>${c}</span>`).join('');
         footer.prepend(big);
     }
 

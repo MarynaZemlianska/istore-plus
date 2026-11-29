@@ -9,29 +9,36 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Onest:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
     <link rel="stylesheet" href="css/animations.css">
-    <meta name="description" content="Демонстрационный лендинг для портфолио Web{LAB} Zemlianska. Не магазин: ничего не продаёт, не принимает платежи и не собирает персональные данные. Не связан с Apple Inc.">
-    <title>iPhone 14 Pro — демо-лендинг | Web{LAB} Zemlianska</title>
+    <meta name="description" content="IStore+ — демонстрационный интернет-магазин техники и электроники, проект для портфолио Web{LAB} Zemlianska. Реальных продаж нет: сайт не принимает заказы и платежи и не собирает персональные данные.">
+    <title>IStore+ — интернет-магазин техники и электроники (демо)</title>
+    <link rel="canonical" href="https://iphones14pro-demo.netlify.app/index.ru.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IStore+">
+    <meta property="og:title" content="IStore+ — интернет-магазин техники и электроники (демо)">
+    <meta property="og:description" content="IStore+ — демонстрационный интернет-магазин техники и электроники, проект для портфолио Web{LAB} Zemlianska. Реальных продаж нет: сайт не принимает заказы и платежи и не собирает персональные данные.">
+    <meta property="og:url" content="https://iphones14pro-demo.netlify.app/index.ru.html">
+    <meta property="og:locale" content="ru_RU">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="touch-icon.png">
     <meta name="theme-color" content="#0b0b0b">
-    <link rel="alternate" hreflang="uk" href="https://iphones14pro.netlify.app/">
-    <link rel="alternate" hreflang="ru" href="https://iphones14pro.netlify.app/index.ru.html">
-    <link rel="alternate" hreflang="en" href="https://iphones14pro.netlify.app/index.eng.html">
-    <link rel="alternate" hreflang="x-default" href="https://iphones14pro.netlify.app/">
+    <link rel="alternate" hreflang="uk" href="https://iphones14pro-demo.netlify.app/">
+    <link rel="alternate" hreflang="ru" href="https://iphones14pro-demo.netlify.app/index.ru.html">
+    <link rel="alternate" hreflang="en" href="https://iphones14pro-demo.netlify.app/index.eng.html">
+    <link rel="alternate" hreflang="x-default" href="https://iphones14pro-demo.netlify.app/">
 </head>
 
 <body>
     <div class="demo-notice" role="note" aria-label="Уведомление о демонстрационном сайте">
         <div class="container demo-notice__inner">
             <span class="demo-notice__tag">Demo</span>
-            <p class="demo-notice__text"><strong>Демонстрационный проект для портфолио Web{LAB}&nbsp;Zemlianska.</strong> Сайт не связан с Apple&nbsp;Inc., ничего не продаёт и не принимает платежи.</p>
+            <p class="demo-notice__text"><strong>IStore+ — демонстрационный проект для портфолио Web{LAB}&nbsp;Zemlianska.</strong> Реальных продаж нет: сайт не принимает заказы и платежи и не является официальным магазином производителя.</p>
         </div>
     </div>
     <header class="header fade-in">
         <div class="container">
             <nav class="nav fade-in">
-                <button class="menu-btn" type="button">
+                <button class="menu-btn" type="button" aria-label="Открыть меню" aria-controls="mobileMenu">
                     <span class="btn-line"></span>
                     <span class="btn-line"></span>
                     <span class="btn-line"></span>
@@ -48,8 +55,8 @@
                         <a class="menu-link" href="#section3">Заказать</a>
                     </li>
                 </ul>   
-                <a class="nav-logo">
-                    <img class="logo-img" src="images/logo.svg" alt="Web{LAB} Zemlianska — логотип">
+                <a class="nav-logo brand-logo" href="#top" aria-label="IStore+ — в начало страницы">
+                    <span class="brand-logo__word">IStore</span><span class="brand-logo__plus">+</span>
                 </a>
                 <div class="nav-right">
                     <div class="languages">
@@ -70,7 +77,7 @@
                 <picture>
                     <source srcset="/images-avif/iphone.avif" type="image/avif">
                     <source srcset="/images-webp/iphone.webp" type="image/webp">
-                    <img class="headline-img fade-in-scroll" src="images/iphone.png" alt="IPHONE 14 PRO">
+                    <img class="headline-img fade-in-scroll" src="images/iphone.png" alt="iPhone 14 Pro в четырёх цветах">
                 </picture>
                 <a class="headline-btn fade-in-scroll" href="#" id="openModal">ВЫБРАТЬ</a>
             </div>
@@ -96,7 +103,7 @@
                     <picture>
                         <source srcset="/images-avif/iphone-news.avif" type="image/avif">
                         <source srcset="/images-webp/iphone-news.webp" type="image/webp">
-                        <img class="images-new fade-in-scroll" src="images/iphone-news.jpg" alt="iphone">
+                        <img class="images-new fade-in-scroll" src="images/iphone-news.jpg" alt="iPhone 14 Pro, вид спереди и сзади">
                     </picture>
                 </div>
             </div>
@@ -109,7 +116,7 @@
                         <picture>
                             <source srcset="/images-avif/color-1.avif" type="image/avif">
                             <source srcset="/images-webp/color-1.webp" type="image/webp">
-                            <img class="contacts-img" src="images/color-1.jpg" alt="iphone">
+                            <img class="contacts-img" src="images/color-1.jpg" alt="iPhone 14 Pro, серебристый">
                         </picture>
                         <h3 class="color-text-en fade-in-scroll">Silver</h3>
                         <p class="color-text fade-in-scroll">Серебристый</p>
@@ -118,7 +125,7 @@
                         <picture>
                             <source srcset="/images-avif/color-2.avif" type="image/avif">
                             <source srcset="/images-webp/color-2.webp" type="image/webp">
-                            <img class="contacts-img" src="images/color-2.jpg" alt="iphone">
+                            <img class="contacts-img" src="images/color-2.jpg" alt="iPhone 14 Pro, тёмно-фиолетовый">
                         </picture>
                         <h3 class="color-text-en fade-in-scroll">Deep Purple</h3>
                         <p class="color-text fade-in-scroll">Тёмно-фиолетовый</p>
@@ -127,7 +134,7 @@
                         <picture>
                             <source srcset="/images-avif/color-3.avif" type="image/avif">
                             <source srcset="/images-webp/color-3.webp" type="image/webp">
-                            <img class="contacts-img" src="images/color-3.jpg" alt="iphone">
+                            <img class="contacts-img" src="images/color-3.jpg" alt="iPhone 14 Pro, золотой">
                         </picture>
                         <h3 class="color-text-en fade-in-scroll">Gold</h3>
                         <p class="color-text fade-in-scroll">Золотой</p>
@@ -136,7 +143,7 @@
                         <picture>
                             <source srcset="/images-avif/color-4.avif" type="image/avif">
                             <source srcset="/images-webp/color-4.webp" type="image/webp">
-                            <img class="contacts-img" src="images/color-4.jpg" alt="iphone">
+                            <img class="contacts-img" src="images/color-4.jpg" alt="iPhone 14 Pro, космический чёрный">
                         </picture>
                         <h3 class="color-text-en fade-in-scroll">Space Black</h3>
                         <p class="color-text fade-in-scroll">Космический чёрный</p>
@@ -152,7 +159,7 @@
                             <h2 class="contacts-title fade-in-scroll" id="section3">ХОЧЕШЬ IPHONE 14 PRO?</h2>
                             <input type="text" data-field="name" autocomplete="off" class="contacts-input fade-in-scroll" placeholder="Ваше имя" required>
                             <input type="text" inputmode="tel" data-field="phone" autocomplete="off" class="contacts-input fade-in-scroll" placeholder="Номер телефона" required>
-                            <select class="input-color" data-field="color" required>
+                            <select class="input-color" data-field="color" aria-label="Цвет" required>
                                 <option value="" disabled selected>Выбрать цвет</option>
                                 <option value="silver">Серебристый</option>
                                 <option value="dark">Тёмно-фиолетовый</option>
@@ -166,7 +173,7 @@
                     <picture>
                         <source srcset="/images-avif/contact.avif" type="image/avif">
                         <source srcset="/images-webp/contact.webp" type="image/webp">
-                        <img class="contacts-img" src="images/contact.jpg" alt="iphone">
+                        <img class="contacts-img" src="images/contact.jpg" alt="Камера iPhone 14 Pro крупным планом">
                     </picture>
                 </div>
             </div>
@@ -176,12 +183,12 @@
         <div class="container">
             <div class="footer-inner">
                 <span class="footer-phone footer-credit">Web{LAB} Zemlianska</span>
-                <a class="footer-logo">
-                    <img class="logo-img" src="images/logo.svg" alt="Web{LAB} Zemlianska — логотип">
+                <a class="footer-logo brand-logo" href="#top" aria-label="IStore+ — в начало страницы">
+                    <span class="brand-logo__word">IStore</span><span class="brand-logo__plus">+</span>
                 </a>
                 <a class="footer-link" href="politics-of-confident.html" target="_blank" rel="noopener">Политика конфиденциальности</a>
             </div>
-            <p class="footer-note">Демонстрационный проект для портфолио Web{LAB} Zemlianska. Это не магазин: товары не продаются, заказы и платежи не принимаются, персональные данные не собираются. Сайт не связан с Apple Inc. и не одобрен ею. Apple и iPhone — товарные знаки Apple Inc., упомянутые исключительно в иллюстративных целях.</p>
+            <p class="footer-note">IStore+ — вымышленный бренд и демонстрационный проект для портфолио Web{LAB} Zemlianska. Это не настоящий магазин: товары не продаются, заказы и платежи не принимаются, персональные данные не собираются. Сайт не является официальным магазином, представителем или авторизованным продавцом какого-либо производителя. Названия моделей и товарные знаки принадлежат их правообладателям и упомянуты исключительно в иллюстративных целях.</p>
         </div>
     </footer>
     <div class="mobile-menu" id="mobileMenu">
@@ -200,7 +207,7 @@
                             <h2 class="contacts-title fade-in-scroll" id="modal-title">ХОЧЕШЬ IPHONE 14 PRO?</h2>
                             <input type="text" data-field="name" autocomplete="off" class="contacts-input fade-in-scroll" placeholder="Ваше имя" required>
                             <input type="text" inputmode="tel" data-field="phone" autocomplete="off" class="contacts-input fade-in-scroll" placeholder="Номер телефона" required>
-                            <select class="input-color" data-field="color" required>
+                            <select class="input-color" data-field="color" aria-label="Цвет" required>
                                 <option value="" disabled selected>Выберите желаемый цвет</option>
                                 <option value="silver">Серебристый</option>
                                 <option value="dark">Тёмно-фиолетовый</option>
